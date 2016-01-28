@@ -1,4 +1,8 @@
-## HOW TO 101
+HOW TO
+======
+_Guide to git for FJF n00bs_
+
+### Lesson 1: Update your_branch with master branch
 
 In order to update files on your branch with most up-to-date files:
 
