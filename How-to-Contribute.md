@@ -1,5 +1,3 @@
-HOW TO
-======
 _Guide to git for FJF n00bs_
 
 ### Lesson 1: Clone the repo
