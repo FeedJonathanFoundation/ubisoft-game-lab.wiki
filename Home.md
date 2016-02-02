@@ -1,6 +1,6 @@
 ## Welcome to the ubisoft-game-lab wiki!
 
-Check out git lessons presented by Alex & Stella
+Check out these lessons presented by Alex & Stella
 
 [Part 1: How to contribute](https://github.com/FeedJonathanFoundation/ubisoft-game-lab/wiki/How-to-Contribute)
 
