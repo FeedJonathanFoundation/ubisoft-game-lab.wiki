@@ -7,3 +7,4 @@
 * Soundbank Path - for build (ask Stella)
 * Player and camera active for scene 1 only
 * Player prefab - debug off, health = 40
+* Sound volumes (ask Mark)
