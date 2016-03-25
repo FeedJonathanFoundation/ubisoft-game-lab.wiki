@@ -10,3 +10,6 @@
 ## Sound
 * Soundbank Path - for build (ask Stella)
 * Sound mixing (ask Mark)
+
+## Build Settings
+* Build settings levels are correct and load properly
